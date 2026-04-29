@@ -1,0 +1,1444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DRICE + DCAMD | Strategic Execution Roadmap | Daystar University</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+:root {
+  --orange: #F47B20;
+  --orange-light: #FFA64D;
+  --orange-pale: #FFF3E8;
+  --orange-mid: #FFD4A8;
+  --sky: #1A9BD7;
+  --sky-dark: #0D6FA0;
+  --sky-deep: #0A4D72;
+  --sky-pale: #E6F5FC;
+  --sky-mid: #A8D9F0;
+  --white: #FFFFFF;
+  --text: #0D2B3E;
+  --text-light: #3A6080;
+  --gray: #F2F6FA;
+  --border: #D0E8F5;
+}
+* { margin:0; padding:0; box-sizing:border-box; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: linear-gradient(135deg, #0A4D72 0%, #0D6FA0 40%, #1A9BD7 100%);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 2rem 1rem 3rem;
+}
+
+.wrapper {
+  width: 1200px;
+  max-width: 97vw;
+}
+
+/* ── HEADER BAR ── */
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.8rem 1.5rem;
+  background: rgba(255,255,255,0.12);
+  backdrop-filter: blur(10px);
+  border-radius: 1rem;
+  margin-bottom: 1rem;
+  border: 1px solid rgba(255,255,255,0.2);
+}
+.topbar-logo {
+  font-family: 'Syne', sans-serif;
+  font-weight: 800;
+  font-size: 1.1rem;
+  color: #fff;
+  letter-spacing: 0.04em;
+}
+.topbar-logo span { color: var(--orange-light); }
+.topbar-right {
+  font-size: 0.78rem;
+  color: rgba(255,255,255,0.7);
+  font-weight: 500;
+}
+
+/* ── SLIDES SHELL ── */
+.slides-shell {
+  background: #fff;
+  border-radius: 1.8rem;
+  overflow: hidden;
+  box-shadow: 0 30px 60px -10px rgba(0,0,0,0.35);
+  position: relative;
+}
+
+/* slide accent stripe */
+.slides-shell::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 5px;
+  background: linear-gradient(90deg, var(--sky-dark), var(--sky), var(--orange-light), var(--orange));
+  z-index: 10;
+}
+
+/* ── SLIDE BASE ── */
+.slide {
+  display: none;
+  min-height: 540px;
+  padding: 2.8rem 3rem 2rem;
+  animation: fadeIn 0.35s ease;
+  position: relative;
+  overflow: hidden;
+}
+.slide.active { display: flex; flex-direction: column; }
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ── SLIDE BG DECORATION ── */
+.slide::after {
+  content: '';
+  position: absolute;
+  right: -80px; bottom: -80px;
+  width: 320px; height: 320px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(26,155,215,0.07) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+/* ── TYPOGRAPHY ── */
+.slide-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: var(--orange-pale);
+  color: var(--orange);
+  font-family: 'Syne', sans-serif;
+  font-weight: 700;
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0.3rem 0.9rem;
+  border-radius: 50px;
+  border: 1px solid var(--orange-mid);
+  margin-bottom: 1rem;
+  width: fit-content;
+}
+.slide-tag.sky {
+  background: var(--sky-pale);
+  color: var(--sky-dark);
+  border-color: var(--sky-mid);
+}
+
+h1.hero {
+  font-family: 'Syne', sans-serif;
+  font-size: 3.6rem;
+  font-weight: 800;
+  line-height: 1.05;
+  color: var(--sky-deep);
+  letter-spacing: -0.03em;
+}
+h1.hero .accent { color: var(--orange); }
+
+h2.slide-title {
+  font-family: 'Syne', sans-serif;
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--sky-deep);
+  margin-bottom: 1.3rem;
+  position: relative;
+  padding-left: 1.2rem;
+}
+h2.slide-title::before {
+  content: '';
+  position: absolute;
+  left: 0; top: 0; bottom: 0;
+  width: 5px;
+  background: linear-gradient(to bottom, var(--orange), var(--sky));
+  border-radius: 4px;
+}
+
+h3 {
+  font-family: 'Syne', sans-serif;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--sky-dark);
+  margin: 0.8rem 0 0.35rem;
+}
+
+p { color: var(--text-light); line-height: 1.7; font-size: 0.95rem; }
+ul { list-style: none; }
+ul li { color: var(--text-light); line-height: 1.65; font-size: 0.95rem; padding: 0.25rem 0 0.25rem 1.4rem; position: relative; }
+ul li::before { content: '→'; position: absolute; left: 0; color: var(--orange); font-weight: 700; }
+
+/* ── GRIDS ── */
+.g2 { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; margin: 1rem 0; }
+.g3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 1rem; margin: 1rem 0; }
+.g2-3 { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; margin: 1rem 0; }
+
+/* ── CARDS ── */
+.card {
+  background: var(--gray);
+  border-radius: 1.1rem;
+  padding: 1.1rem 1.3rem;
+  border: 1px solid var(--border);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.card:hover { transform: translateY(-2px); box-shadow: 0 6px 16px rgba(26,155,215,0.12); }
+
+.card.orange-top { border-top: 4px solid var(--orange); background: var(--orange-pale); border-color: #F5C89A; }
+.card.sky-top    { border-top: 4px solid var(--sky);    background: var(--sky-pale);    border-color: var(--sky-mid); }
+.card.orange-left { border-left: 4px solid var(--orange); background: #fff; }
+.card.sky-left    { border-left: 4px solid var(--sky);    background: #fff; }
+
+.card-icon { font-size: 1.5rem; margin-bottom: 0.5rem; }
+.card strong { font-family: 'Syne', sans-serif; color: var(--text); font-size: 0.95rem; }
+
+/* ── STOP/GO CARDS ── */
+.stop-go { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; margin: 1rem 0; }
+.stop-card {
+  border-radius: 1.1rem;
+  padding: 1.2rem 1.4rem;
+}
+.stop-card.stop {
+  background: #FFF0E6;
+  border: 1.5px solid #F5C89A;
+  border-top: 5px solid var(--orange);
+}
+.stop-card.go {
+  background: var(--sky-pale);
+  border: 1.5px solid var(--sky-mid);
+  border-top: 5px solid var(--sky);
+}
+.stop-card .label {
+  font-family: 'Syne', sans-serif;
+  font-weight: 800;
+  font-size: 0.8rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin-bottom: 0.6rem;
+}
+.stop-card.stop .label { color: var(--orange); }
+.stop-card.go  .label { color: var(--sky-dark); }
+
+/* ── QUOTE BLOCK ── */
+.quote-block {
+  background: linear-gradient(135deg, var(--orange-pale), #fff);
+  border-left: 5px solid var(--orange);
+  border-radius: 0 1rem 1rem 0;
+  padding: 1rem 1.5rem;
+  margin: 1rem 0;
+  font-style: italic;
+  color: var(--text);
+  font-size: 0.95rem;
+  font-weight: 500;
+  line-height: 1.65;
+}
+.quote-block.sky {
+  background: linear-gradient(135deg, var(--sky-pale), #fff);
+  border-left-color: var(--sky);
+}
+
+/* ── SCRIPTURE ── */
+.scripture {
+  text-align: center;
+  font-style: italic;
+  color: var(--sky-dark);
+  font-size: 0.9rem;
+  margin-top: 1rem;
+  padding: 0.7rem 1.5rem;
+  background: var(--sky-pale);
+  border-radius: 50px;
+  width: fit-content;
+  align-self: center;
+}
+
+/* ── PILLARS ROW ── */
+.pillars-row {
+  display: flex;
+  gap: 0.8rem;
+  margin: 1.2rem 0;
+  flex-wrap: wrap;
+}
+.pillar-box {
+  flex: 1;
+  min-width: 120px;
+  background: var(--sky-pale);
+  border: 1.5px solid var(--sky-mid);
+  border-bottom: 4px solid var(--sky);
+  border-radius: 1rem;
+  padding: 1rem 0.8rem;
+  text-align: center;
+  font-family: 'Syne', sans-serif;
+  font-weight: 700;
+  font-size: 0.85rem;
+  color: var(--sky-deep);
+  transition: background 0.2s;
+}
+.pillar-box i { font-size: 1.4rem; color: var(--orange); display: block; margin-bottom: 0.4rem; }
+.pillar-box:nth-child(even) {
+  background: var(--orange-pale);
+  border-color: var(--orange-mid);
+  border-bottom-color: var(--orange);
+  color: #7A3A0A;
+}
+
+/* ── PIPELINE STEPS ── */
+.pipeline {
+  display: flex;
+  gap: 0;
+  margin: 1.2rem 0;
+  flex-wrap: wrap;
+}
+.pipe-step {
+  flex: 1;
+  min-width: 140px;
+  background: var(--sky-pale);
+  padding: 1rem;
+  text-align: center;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--sky-deep);
+  font-family: 'Syne', sans-serif;
+  position: relative;
+}
+.pipe-step:nth-child(odd) { background: var(--orange-pale); color: #6A3010; }
+.pipe-step:not(:last-child)::after {
+  content: '▶';
+  position: absolute;
+  right: -12px; top: 50%; transform: translateY(-50%);
+  font-size: 1.2rem;
+  color: var(--sky);
+  z-index: 5;
+}
+.pipe-step:nth-child(odd):not(:last-child)::after { color: var(--orange); }
+.pipe-step i { font-size: 1.3rem; display: block; margin-bottom: 0.3rem; }
+
+/* ── TIMELINE ── */
+.timeline-row {
+  display: flex;
+  gap: 0.7rem;
+  margin: 1rem 0;
+  flex-wrap: wrap;
+}
+.tl-box {
+  flex: 1;
+  min-width: 130px;
+  background: #fff;
+  border: 1.5px solid var(--border);
+  border-bottom: 4px solid var(--sky);
+  border-radius: 1rem;
+  padding: 0.9rem 1rem;
+}
+.tl-box:nth-child(odd) { border-bottom-color: var(--orange); }
+.tl-box .month {
+  font-family: 'Syne', sans-serif;
+  font-weight: 800;
+  font-size: 0.9rem;
+  color: var(--sky-dark);
+  margin-bottom: 0.5rem;
+}
+.tl-box:nth-child(odd) .month { color: var(--orange); }
+.tl-box p { font-size: 0.8rem; }
+
+/* ── CLUSTER CARDS ── */
+.cluster-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px,1fr));
+  gap: 0.9rem;
+  margin: 1rem 0;
+}
+.cluster-card {
+  background: linear-gradient(145deg, var(--sky-pale), #fff);
+  border: 1.5px solid var(--sky-mid);
+  border-left: 5px solid var(--sky);
+  border-radius: 1rem;
+  padding: 1rem 1.1rem;
+}
+.cluster-card:nth-child(even) {
+  background: linear-gradient(145deg, var(--orange-pale), #fff);
+  border-color: #F5C89A;
+  border-left-color: var(--orange);
+}
+.cluster-card strong {
+  font-family: 'Syne', sans-serif;
+  font-size: 0.9rem;
+  color: var(--sky-deep);
+  display: block;
+  margin-bottom: 0.3rem;
+}
+.cluster-card:nth-child(even) strong { color: #7A3A0A; }
+.cluster-card span { font-size: 0.8rem; color: var(--text-light); }
+
+/* ── METRICS HIGHLIGHT ── */
+.metric-row {
+  display: flex;
+  gap: 1rem;
+  margin: 1rem 0;
+  flex-wrap: wrap;
+}
+.metric-box {
+  flex: 1;
+  min-width: 130px;
+  text-align: center;
+  background: var(--sky-pale);
+  border: 1.5px solid var(--sky-mid);
+  border-radius: 1.2rem;
+  padding: 1.1rem;
+}
+.metric-box:nth-child(odd) { background: var(--orange-pale); border-color: var(--orange-mid); }
+.metric-box .num {
+  font-family: 'Syne', sans-serif;
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--sky-dark);
+  line-height: 1;
+  margin-bottom: 0.3rem;
+}
+.metric-box:nth-child(odd) .num { color: var(--orange); }
+.metric-box .lbl { font-size: 0.78rem; color: var(--text-light); font-weight: 500; }
+
+/* ── BIG STATEMENT ── */
+.big-statement {
+  background: linear-gradient(135deg, var(--sky-deep) 0%, var(--sky-dark) 100%);
+  border-radius: 1.4rem;
+  padding: 1.6rem 2rem;
+  color: #fff;
+  margin: 1rem 0;
+  position: relative;
+  overflow: hidden;
+}
+.big-statement::before {
+  content: '';
+  position: absolute;
+  right: -40px; top: -40px;
+  width: 180px; height: 180px;
+  background: rgba(255,255,255,0.06);
+  border-radius: 50%;
+}
+.big-statement p { color: rgba(255,255,255,0.9); font-size: 1rem; }
+.big-statement strong { color: var(--orange-light); }
+
+/* ── DIVIDER ── */
+.divider {
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--sky-mid), var(--orange-mid), transparent);
+  border: none;
+  margin: 1rem 0;
+}
+
+/* ── HERO SLIDE ── */
+.hero-bg {
+  background: linear-gradient(135deg, var(--sky-deep) 0%, #0D6FA0 60%, #1565A0 100%);
+  color: #fff;
+  min-height: 560px;
+  position: relative;
+  overflow: hidden;
+}
+.hero-bg::after {
+  content: '';
+  position: absolute;
+  right: -100px; bottom: -100px;
+  width: 500px; height: 500px;
+  background: radial-gradient(circle, rgba(244,123,32,0.18) 0%, transparent 65%);
+  pointer-events: none;
+}
+.hero-bg::before {
+  content: '';
+  position: absolute;
+  left: -80px; top: -80px;
+  width: 350px; height: 350px;
+  background: radial-gradient(circle, rgba(255,255,255,0.06) 0%, transparent 70%);
+  pointer-events: none;
+}
+.hero-bg p { color: rgba(255,255,255,0.8); }
+.hero-bg h2.slide-title { color: #fff; }
+.hero-bg h2.slide-title::before { background: linear-gradient(to bottom, var(--orange-light), rgba(255,255,255,0.4)); }
+
+/* ── NAV ── */
+.nav-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 1rem;
+  gap: 1rem;
+}
+.nav-btn {
+  background: rgba(255,255,255,0.15);
+  border: 1.5px solid rgba(255,255,255,0.35);
+  color: #fff;
+  padding: 0.65rem 1.6rem;
+  border-radius: 50px;
+  font-family: 'Syne', sans-serif;
+  font-weight: 600;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex; align-items: center; gap: 0.5rem;
+  backdrop-filter: blur(6px);
+}
+.nav-btn:hover { background: var(--orange); border-color: var(--orange); }
+.nav-btn:disabled { opacity: 0.35; cursor: default; }
+.slide-counter {
+  font-family: 'Syne', sans-serif;
+  font-weight: 700;
+  font-size: 0.85rem;
+  color: rgba(255,255,255,0.85);
+  background: rgba(255,255,255,0.12);
+  padding: 0.4rem 1.2rem;
+  border-radius: 50px;
+  border: 1px solid rgba(255,255,255,0.2);
+}
+
+/* ── DOTS ── */
+.dots {
+  display: flex; gap: 0.45rem;
+  justify-content: center;
+  margin-top: 0.9rem;
+  flex-wrap: wrap;
+}
+.dot {
+  width: 8px; height: 8px;
+  background: rgba(255,255,255,0.3);
+  border-radius: 50%;
+  cursor: pointer;
+  transition: all 0.25s;
+}
+.dot.active { background: var(--orange); width: 24px; border-radius: 8px; }
+.dot:hover:not(.active) { background: rgba(255,255,255,0.6); }
+
+footer {
+  text-align: center;
+  color: rgba(255,255,255,0.55);
+  font-size: 0.72rem;
+  margin-top: 1rem;
+  letter-spacing: 0.03em;
+}
+
+/* ── PROGRESS BAR ── */
+.progress-bar {
+  height: 3px;
+  background: rgba(255,255,255,0.15);
+  border-radius: 3px;
+  overflow: hidden;
+  margin-bottom: 0.8rem;
+}
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--sky), var(--orange));
+  transition: width 0.3s ease;
+  border-radius: 3px;
+}
+
+/* ── DCAMD BADGE ── */
+.dcamd-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: linear-gradient(90deg, var(--sky-pale), #fff);
+  border: 1.5px solid var(--sky-mid);
+  color: var(--sky-dark);
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 0.25rem 0.8rem;
+  border-radius: 50px;
+  margin: 0.3rem 0;
+}
+
+/* RESPONSIVE */
+@media (max-width: 700px) {
+  .slide { padding: 1.5rem; min-height: auto; }
+  h1.hero { font-size: 2.4rem; }
+  h2.slide-title { font-size: 1.4rem; }
+  .g2, .g3, .stop-go { grid-template-columns: 1fr; }
+  .pillars-row { gap: 0.5rem; }
+  .pillar-box { min-width: 90px; }
+}
+</style>
+</head>
+<body>
+<div class="wrapper">
+  <div class="topbar">
+    <div class="topbar-logo">DRICE <span>+</span> DCAMD · Daystar University</div>
+    <div class="topbar-right">Integrated Research-to-Enterprise Roadmap · April 2026</div>
+  </div>
+
+  <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+
+  <div class="slides-shell" id="slidesShell">
+
+    <!-- S1: TITLE -->
+    <div class="slide active hero-bg" id="slide1">
+      <span class="slide-tag" style="background:rgba(244,123,32,0.2);border-color:rgba(244,123,32,0.4);color:#FFA64D;">
+        <i class="fas fa-university"></i> Integrated Institutional Ecosystem
+      </span>
+      <div style="flex:1;display:flex;flex-direction:column;justify-content:center;">
+        <div style="font-family:'Syne',sans-serif;font-size:0.8rem;font-weight:600;color:rgba(255,255,255,0.5);letter-spacing:0.1em;text-transform:uppercase;margin-bottom:0.8rem;">
+          Daystar University · Strategic Execution Roadmap
+        </div>
+        <h1 class="hero" style="color:#fff;font-size:4rem;">DRICE <span class="accent">+</span> DCAMD</h1>
+        <div style="font-family:'Syne',sans-serif;font-size:1.6rem;font-weight:700;color:rgba(255,255,255,0.85);margin:0.3rem 0 1.2rem;line-height:1.3;">
+          From <span style="color:var(--orange-light)">Activity Mode</span> to <span style="color:var(--sky-mid)">Ecosystem Mode</span>
+        </div>
+        <div style="font-size:1rem;color:rgba(255,255,255,0.65);margin-bottom:1.5rem;">
+          Building a Faith-Integrated Research-to-Enterprise Pipeline for Africa
+        </div>
+        <div class="pillars-row">
+          <div class="pillar-box" style="background:rgba(255,255,255,0.1);border-color:rgba(255,255,255,0.2);color:#fff;">
+            <i class="fas fa-flask" style="color:var(--orange-light);"></i>Research
+          </div>
+          <div class="pillar-box" style="background:rgba(244,123,32,0.15);border-color:rgba(244,123,32,0.3);color:#FFA64D;">
+            <i class="fas fa-lightbulb" style="color:var(--orange-light);"></i>Innovation
+          </div>
+          <div class="pillar-box" style="background:rgba(255,255,255,0.1);border-color:rgba(255,255,255,0.2);color:#fff;">
+            <i class="fas fa-chart-line" style="color:var(--sky-mid);"></i>Commercialisation
+          </div>
+          <div class="pillar-box" style="background:rgba(26,155,215,0.15);border-color:rgba(26,155,215,0.3);color:var(--sky-mid);">
+            <i class="fas fa-rocket" style="color:var(--sky-mid);"></i>Entrepreneurship
+          </div>
+        </div>
+        <div class="quote-block" style="background:rgba(244,123,32,0.12);border-left-color:var(--orange-light);">
+          <i class="fas fa-quote-left" style="color:var(--orange-light);margin-right:0.5rem;"></i>
+          <span style="color:rgba(255,255,255,0.9);">"The plans of the diligent lead surely to abundance" — <em>Proverbs 21:5</em></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- S2: CONTEXT & VC MANDATE -->
+    <div class="slide">
+      <span class="slide-tag"><i class="fas fa-bullhorn"></i> Strategic Context</span>
+      <h2 class="slide-title">The Mandate: VC's Six-Theme Enterprise Framework</h2>
+      <div class="big-statement">
+        <p style="font-size:1.1rem;font-weight:600;margin-bottom:0.6rem;">Our value chain mirrors the VC's framework:</p>
+        <p><strong>Identity → Impact → Innovation → Commercialisation → Collaboration → Sustainability</strong></p>
+        <p style="margin-top:0.7rem;font-size:0.9rem;">DRICE + DCAMD operationalise every link in this chain — from research culture to revenue generation.</p>
+      </div>
+      <div class="stop-go">
+        <div class="stop-card stop">
+          <div class="label"><i class="fas fa-stop-circle"></i> What we leave behind</div>
+          <ul>
+            <li>Event headcounts as success metrics</li>
+            <li>Workshop satisfaction scores</li>
+            <li>Activity reports without impact data</li>
+            <li>Isolated departmental silos</li>
+          </ul>
+        </div>
+        <div class="stop-card go">
+          <div class="label"><i class="fas fa-play-circle"></i> What we are building</div>
+          <ul>
+            <li>Institutional research pipelines</li>
+            <li>Measurable outputs: proposals, manuscripts, prototypes</li>
+            <li>Revenue from grants, licensing & consultancy</li>
+            <li>Coordinated cross-school ecosystem</li>
+          </ul>
+        </div>
+      </div>
+      <p class="scripture"><i class="fas fa-book-open"></i> "See, I am doing a new thing… do you not perceive it?" — Isaiah 43:19</p>
+    </div>
+
+    <!-- S3: CORE SHIFT -->
+    <div class="slide">
+      <span class="slide-tag sky"><i class="fas fa-exchange-alt"></i> Paradigm Shift</span>
+      <h2 class="slide-title">Core Shift: Activity Mode → Ecosystem Mode</h2>
+      <div class="quote-block">
+        Our new operating question is no longer <em>"What events should we run?"</em> — it is <em>"What institutional outputs did we generate this quarter?"</em>
+      </div>
+      <div class="g2" style="margin-top:1rem;">
+        <div class="card orange-top">
+          <div class="label" style="font-family:'Syne',sans-serif;font-weight:800;font-size:0.78rem;color:var(--orange);text-transform:uppercase;letter-spacing:0.05em;margin-bottom:0.7rem;">❌ Activity Mode</div>
+          <ul>
+            <li>How many workshops did we hold?</li>
+            <li>Attendance and satisfaction counts</li>
+            <li>Event calendars as deliverables</li>
+            <li>Departmental silos with no shared pipeline</li>
+            <li>Reporting frequency, not quality</li>
+          </ul>
+        </div>
+        <div class="card sky-top">
+          <div class="label" style="font-family:'Syne',sans-serif;font-weight:800;font-size:0.78rem;color:var(--sky-dark);text-transform:uppercase;letter-spacing:0.05em;margin-bottom:0.7rem;">✅ Ecosystem Mode</div>
+          <ul>
+            <li>Grant proposals submitted per quarter</li>
+            <li>Manuscripts produced and published</li>
+            <li>IP disclosures and KIPI filings</li>
+            <li>Non-tuition revenue generated</li>
+            <li>Industry MOUs and spin-off ventures</li>
+          </ul>
+        </div>
+      </div>
+      <div class="big-statement" style="margin-top:0.8rem;">
+        <p><strong>New language:</strong> "We ran a 6-week accelerator that produced <strong>3 grant proposals, 2 manuscripts, and 1 prototype</strong> — generating KES X in funding pipeline."</p>
+      </div>
+    </div>
+
+    <!-- S4: RESEARCH IDENTITY -->
+    <div class="slide">
+      <span class="slide-tag sky"><i class="fas fa-fingerprint"></i> Institutional Identity</span>
+      <h2 class="slide-title">Daystar Research Identity Statement</h2>
+      <div class="big-statement">
+        <p style="font-size:1.1rem;font-weight:700;color:#fff;margin-bottom:0.6rem;">Who We Are:</p>
+        <p>Faith-integrated, Africa-centred, applied scholarship where <strong>intellectual rigour meets moral purpose</strong>.</p>
+      </div>
+      <div class="g3">
+        <div class="card sky-left">
+          <div class="card-icon"><i class="fas fa-cross" style="color:var(--sky);"></i></div>
+          <strong>Faith-Integrated</strong>
+          <p>Christian ethical frameworks as a rigorous analytical lens — not a restriction, but a distinctive advantage.</p>
+        </div>
+        <div class="card orange-left">
+          <div class="card-icon"><i class="fas fa-globe-africa" style="color:var(--orange);"></i></div>
+          <strong>Africa-Centred</strong>
+          <p>Knowledge generated for and from the African context. Our geography is our intellectual home base.</p>
+        </div>
+        <div class="card sky-left">
+          <div class="card-icon"><i class="fas fa-tools" style="color:var(--sky);"></i></div>
+          <strong>Applied Scholarship</strong>
+          <p>Research measured by what actually changes — policies reformed, innovations deployed, lives transformed.</p>
+        </div>
+      </div>
+      <div class="quote-block sky">
+        <strong>Our distinctive lane:</strong> No other university in East Africa owns <strong>Faith + Innovation + African Relevance</strong> at scale. DRICE + DCAMD ensure we run in it with excellence.
+      </div>
+    </div>
+
+    <!-- S5: FOUR PILLARS INTERCONNECT -->
+    <div class="slide">
+      <span class="slide-tag"><i class="fas fa-project-diagram"></i> Pillar Architecture</span>
+      <h2 class="slide-title">How the Four Pillars Interconnect</h2>
+      <div class="pillars-row">
+        <div class="pillar-box"><i class="fas fa-flask"></i>Research</div>
+        <div class="pillar-box"><i class="fas fa-lightbulb"></i>Innovation</div>
+        <div class="pillar-box"><i class="fas fa-chart-line"></i>Commercialisation</div>
+        <div class="pillar-box"><i class="fas fa-rocket"></i>Entrepreneurship</div>
+      </div>
+      <div class="pipeline">
+        <div class="pipe-step"><i class="fas fa-book"></i>Research<br><small>Generates Knowledge</small></div>
+        <div class="pipe-step"><i class="fas fa-lightbulb"></i>Innovation<br><small>Translates to Prototypes</small></div>
+        <div class="pipe-step"><i class="fas fa-handshake"></i>Commercialisation<br><small>Creates Market Pathways</small></div>
+        <div class="pipe-step"><i class="fas fa-rocket"></i>Entrepreneurship<br><small>Builds Ventures & Spin-offs</small></div>
+      </div>
+      <div class="card sky-top" style="margin-top:1rem;">
+        <strong><i class="fas fa-microchip" style="color:var(--sky);margin-right:0.5rem;"></i>DCAMD is the Technical Engine</strong>
+        <p style="margin-top:0.4rem;">Provides AI models, data infrastructure, and advanced analytics training that powers every pillar. Without DCAMD's technical backbone, the pipeline cannot run at scale or commercial readiness.</p>
+      </div>
+    </div>
+
+    <!-- S6: RESEARCH-TO-ENTERPRISE PIPELINE -->
+    <div class="slide">
+      <span class="slide-tag sky"><i class="fas fa-sitemap"></i> Pipeline Architecture</span>
+      <h2 class="slide-title">Research-to-Enterprise Pipeline</h2>
+      <p>Every DRICE programme is explicitly placed in one pipeline stage. Outputs flow downstream toward commercialisation.</p>
+      <div class="g2" style="margin-top:1rem;">
+        <div class="card orange-left">
+          <span class="slide-tag" style="font-size:0.68rem;margin-bottom:0.4rem;">Stage 1</span>
+          <h3><i class="fas fa-graduation-cap"></i> Capacity Building</h3>
+          <p>Training accelerators & research clinics build foundational readiness across faculty and postgraduates.</p>
+        </div>
+        <div class="card sky-left">
+          <span class="slide-tag sky" style="font-size:0.68rem;margin-bottom:0.4rem;">Stage 2</span>
+          <h3><i class="fas fa-flask"></i> Research Production</h3>
+          <p>Thematic clusters and writing sprints generate papers, grant proposals, and validated datasets.</p>
+        </div>
+        <div class="card orange-left">
+          <span class="slide-tag" style="font-size:0.68rem;margin-bottom:0.4rem;">Stage 3</span>
+          <h3><i class="fas fa-cogs"></i> Innovation Translation</h3>
+          <p>Pilots, policy briefs, and prototypes that are usable by government, NGOs, and industry.</p>
+        </div>
+        <div class="card sky-left">
+          <span class="slide-tag sky" style="font-size:0.68rem;margin-bottom:0.4rem;">Stage 4</span>
+          <h3><i class="fas fa-coins"></i> Commercialisation</h3>
+          <p>IP protection via KIPI/KECOBO, industry licensing, consultancy revenue, and non-tuition income streams.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- S7: ECOSYSTEM MAPPING -->
+    <div class="slide">
+      <span class="slide-tag"><i class="fas fa-map"></i> Immediate Action</span>
+      <h2 class="slide-title">Research Ecosystem Mapping (Month 1–2)</h2>
+      <div class="quote-block">
+        <i class="fas fa-search" style="color:var(--orange);margin-right:0.5rem;"></i>
+        "Ecosystem Mapping: turning invisible institutional strengths into strategic intelligence — discovering who is doing what, where the gaps are, and where the partnerships live."
+      </div>
+      <div class="g3">
+        <div class="card orange-top">
+          <div class="card-icon"><i class="fas fa-file-alt" style="color:var(--orange);"></i></div>
+          <strong>School Research Profiles</strong>
+          <p>Per-school mapping of strengths, research gaps, and partnership potential. School visits: Month 1–2.</p>
+        </div>
+        <div class="card sky-top">
+          <div class="card-icon"><i class="fas fa-map-marked-alt" style="color:var(--sky);"></i></div>
+          <strong>Opportunity Map</strong>
+          <p>Cross-school thematic research opportunity map identifying convergence zones and collaboration leads.</p>
+        </div>
+        <div class="card orange-top">
+          <div class="card-icon"><i class="fas fa-crosshairs" style="color:var(--orange);"></i></div>
+          <strong>DRICE Priority Plan</strong>
+          <p>Where to invest accelerators, who gets cluster leadership, and which schools need most support.</p>
+        </div>
+      </div>
+      <div class="metric-row">
+        <div class="metric-box"><div class="num">10+</div><div class="lbl">Schools Profiled</div></div>
+        <div class="metric-box"><div class="num">8</div><div class="lbl">Weeks to Complete</div></div>
+        <div class="metric-box"><div class="num">3</div><div class="lbl">Deliverables Produced</div></div>
+        <div class="metric-box"><div class="num">∞</div><div class="lbl">Strategic Intelligence</div></div>
+      </div>
+    </div>
+
+    <!-- S8: FIVE CLUSTERS -->
+    <div class="slide">
+      <span class="slide-tag sky"><i class="fas fa-layer-group"></i> Thematic Clusters</span>
+      <h2 class="slide-title">Five Institutional Research Clusters</h2>
+      <div class="cluster-grid">
+        <div class="cluster-card">
+          <strong><i class="fas fa-robot"></i> Faith, Ethics & AI</strong>
+          <span>AI ethics, theology & technology, digital trust, responsible innovation</span>
+        </div>
+        <div class="cluster-card">
+          <strong><i class="fas fa-chalkboard-teacher"></i> Education Innovation</strong>
+          <span>AI in learning, ODeL systems, teacher development, pedagogy research</span>
+        </div>
+        <div class="cluster-card">
+          <strong><i class="fas fa-users"></i> Community Transformation</strong>
+          <span>Youth innovation, social entrepreneurship, mental health, civic engagement</span>
+        </div>
+        <div class="cluster-card">
+          <strong><i class="fas fa-satellite-dish"></i> Media, Digital Society & Comm.</strong>
+          <span>Misinformation research, digital media futures, journalism ethics</span>
+        </div>
+        <div class="cluster-card">
+          <strong><i class="fas fa-balance-scale"></i> Governance, Policy & Law</strong>
+          <span>Digital governance, constitutional law, policy analysis, civic tech</span>
+        </div>
+      </div>
+      <div class="card sky-top" style="margin-top:0.5rem;">
+        <p><strong>Each cluster has:</strong> Named Lead (faculty or senior PG) · 3–5 PG students assigned · Quarterly publication target (min. 1 paper or grant proposal) · Industry partner by end of Semester 1 · DRICE Impact Dashboard tracking</p>
+      </div>
+    </div>
+
+    <!-- S9: CLUSTERS IN ACTION -->
+    <div class="slide">
+      <span class="slide-tag"><i class="fas fa-cogs"></i> Operationalisation</span>
+      <h2 class="slide-title">Making Clusters Work: The Operating Model</h2>
+      <div class="g2">
+        <div>
+          <h3><i class="fas fa-check-circle" style="color:var(--sky);"></i> Cluster Requirements</h3>
+          <ul>
+            <li>Named Cluster Lead — faculty or senior PG researcher</li>
+            <li>Quarterly publication target (minimum 1 output)</li>
+            <li>PG students assigned → co-authorship pipelines</li>
+            <li>Monthly cluster forum for accountability and progress</li>
+            <li>Industry partner secured by Semester 1 end</li>
+          </ul>
+        </div>
+        <div>
+          <h3><i class="fas fa-trophy" style="color:var(--orange);"></i> Cluster Grant Programme</h3>
+          <div class="card orange-top">
+            <p>Clusters can apply for internal DRICE grants to support:</p>
+            <ul>
+              <li>Primary data collection fieldwork</li>
+              <li>Workshop & focus group facilitation</li>
+              <li>Open-access publication fees</li>
+              <li>Dataset curation and licensing</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="quote-block sky" style="margin-top:0.8rem;">
+        <strong>PG Research Fellow Designation:</strong> Top PG students earn DRICE Fellow status — they support cluster leads, co-author papers, facilitate forums, and act as the pipeline's human infrastructure.
+      </div>
+    </div>
+
+    <!-- S10: ACCELERATORS & SPRINTS -->
+    <div class="slide">
+      <span class="slide-tag sky"><i class="fas fa-bolt"></i> Research Acceleration</span>
+      <h2 class="slide-title">6-Week Research Accelerators & Monthly Sprints</h2>
+      <div class="stop-go">
+        <div class="stop-card stop">
+          <div class="label"><i class="fas fa-stop-circle"></i> Old Clinic Model</div>
+          <p>One-off workshop. Attendance recorded. Satisfaction survey. No output tracking. No follow-through.</p>
+        </div>
+        <div class="stop-card go">
+          <div class="label"><i class="fas fa-rocket"></i> New Accelerator Model</div>
+          <p>6-week cohort. Weekly accountability. Live project. Clear deliverables by end: grant draft, manuscript section, or innovation concept note.</p>
+        </div>
+      </div>
+      <div class="g2" style="margin-top:0.8rem;">
+        <div class="card orange-left">
+          <h3><i class="fas fa-calendar-week" style="color:var(--orange);"></i> Monthly Writing Sprints</h3>
+          <p>4-hour structured writing and peer review sessions. Low cost, high output. Every sprint produces a tangible manuscript section or proposal component.</p>
+        </div>
+        <div class="card sky-left">
+          <h3><i class="fas fa-microchip" style="color:var(--sky);"></i> DCAMD's Contribution</h3>
+          <p>Co-delivers accelerators with AI-enabled research training, digital research tools, and AI-assisted methodology capacity development — ensuring technical robustness of every output.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- S11: POSTGRADUATE ENGINE -->
+    <div class="slide">
+      <span class="slide-tag"><i class="fas fa-user-graduate"></i> PG Research Engine</span>
+      <h2 class="slide-title">Postgraduates as Our Research Engine</h2>
+      <div class="big-statement">
+        <p>Postgraduate students are not just beneficiaries of DRICE — they <strong>are the pipeline</strong>. Every PG student is assigned, tracked, and supported to produce.</p>
+      </div>
+      <div class="g2" style="margin-top:1rem;">
+        <div>
+          <ul>
+            <li>Assign PG students to thematic clusters → publication pipelines</li>
+            <li>Monthly PG Research Forum per cluster — manuscript progress accountability</li>
+            <li>Mandatory thesis-to-manuscript conversion for every postgraduate</li>
+            <li>PG-led policy brief per cluster each term — answering "publication to practice"</li>
+            <li>DRICE Fellows programme: top PG students support cluster leads</li>
+          </ul>
+        </div>
+        <div class="card orange-top">
+          <h3><i class="fas fa-award" style="color:var(--orange);"></i> PG Research Fellow Designation</h3>
+          <p>Top PG students are formally recognised as DRICE Fellows. They co-author papers, lead forums, and serve as the human infrastructure of the research pipeline.</p>
+          <div class="dcamd-badge" style="margin-top:0.7rem;"><i class="fas fa-microchip"></i> DCAMD: Provides AI tools, modelling support, and computational supervision for PG technical projects</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- S12: COMMERCIALISATION DESK -->
+    <div class="slide">
+      <span class="slide-tag sky"><i class="fas fa-store"></i> Commercialisation</span>
+      <h2 class="slide-title">Commercialisation Desk: 6-Stage Workflow</h2>
+      <div class="pipeline">
+        <div class="pipe-step"><i class="fas fa-lightbulb"></i>Idea<br>Capture</div>
+        <div class="pipe-step"><i class="fas fa-check"></i>Validation</div>
+        <div class="pipe-step"><i class="fas fa-file-contract"></i>IP<br>Assessment</div>
+        <div class="pipe-step"><i class="fas fa-handshake"></i>Partner<br>Match</div>
+        <div class="pipe-step"><i class="fas fa-route"></i>Revenue<br>Pathway</div>
+        <div class="pipe-step"><i class="fas fa-chart-bar"></i>Track &<br>Report</div>
+      </div>
+      <div class="g2" style="margin-top:0.8rem;">
+        <div class="card orange-left">
+          <h3><i class="fas fa-file-signature" style="color:var(--orange);"></i> Quick Wins</h3>
+          <ul>
+            <li>One-page Innovation Disclosure Form</li>
+            <li>KIPI/KECOBO awareness session</li>
+            <li>Innovation Showcase launch event</li>
+            <li>DRICE Consultancy Product catalogue</li>
+          </ul>
+        </div>
+        <div class="card sky-left">
+          <h3><i class="fas fa-coins" style="color:var(--sky);"></i> Revenue Products</h3>
+          <ul>
+            <li>Research design reviews (consultancy)</li>
+            <li>AI readiness assessments</li>
+            <li>Policy brief production for government</li>
+            <li>Dataset audits and AI ethics advisory</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- S13: DCAMD ROLE - TECHNICAL HUB -->
+    <div class="slide">
+      <span class="slide-tag sky"><i class="fas fa-microchip"></i> DCAMD Role</span>
+      <h2 class="slide-title">DCAMD: Technical Hub for the Research Pipeline</h2>
+      <p>DCAMD (AI & Digital Innovation Hub under SSEH) is not a support function — it is the <strong>technical engine</strong> that makes the research pipeline industrially credible and commercially viable.</p>
+      <div class="g2" style="margin-top:1rem;">
+        <div class="card sky-top">
+          <div class="card-icon"><i class="fas fa-chalkboard" style="color:var(--sky);"></i></div>
+          <strong>Research Training Co-Delivery</strong>
+          <p>Co-delivers accelerators with AI, data science, and computational modelling modules for postgraduates and faculty.</p>
+        </div>
+        <div class="card orange-top">
+          <div class="card-icon"><i class="fas fa-database" style="color:var(--orange);"></i></div>
+          <strong>Technical Research Support</strong>
+          <p>Dataset curation, algorithm design, and computational backbone for all five thematic clusters.</p>
+        </div>
+        <div class="card sky-top">
+          <div class="card-icon"><i class="fas fa-brain" style="color:var(--sky);"></i></div>
+          <strong>AI for Research Modules</strong>
+          <p>Specialised "AI for Research" capacity-building for postgraduates — covering LLMs, data analysis, and AI ethics in scholarship.</p>
+        </div>
+        <div class="card orange-top">
+          <div class="card-icon"><i class="fas fa-industry" style="color:var(--orange);"></i></div>
+          <strong>Industry-Facing AI</strong>
+          <p>Bridges academic questions and technical solutions. Delivers applied AI products ready for licensing or commercialisation.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- S14: ECOSYSTEM COLLABORATION -->
+    <div class="slide">
+      <span class="slide-tag"><i class="fas fa-share-alt"></i> Ecosystem Architecture</span>
+      <h2 class="slide-title">DRICE + DCAMD + Schools: Who Does What</h2>
+      <div class="g3">
+        <div class="card orange-top">
+          <div class="card-icon"><i class="fas fa-university" style="color:var(--orange);"></i></div>
+          <strong>🏛️ DRICE</strong>
+          <p>University-wide research coordination, commercialisation infrastructure, innovation support systems, and institutional policy. Provides the ecosystem architecture.</p>
+        </div>
+        <div class="card sky-top">
+          <div class="card-icon"><i class="fas fa-microchip" style="color:var(--sky);"></i></div>
+          <strong>⚙️ DCAMD (SSEH)</strong>
+          <p>Technical AI expertise, digital innovation capability, AI-driven research methods, and industry-facing AI initiatives. Powers the technical engine.</p>
+        </div>
+        <div class="card orange-top">
+          <div class="card-icon"><i class="fas fa-book-open" style="color:var(--orange);"></i></div>
+          <strong>📚 Schools & Depts</strong>
+          <p>Academic teaching, discipline-specific research depth. DCAMD provides technical infrastructure and modelling tools; DRICE provides the funding and coordination.</p>
+        </div>
+      </div>
+      <div class="quote-block sky">
+        <i class="fas fa-arrows-alt-h" style="color:var(--sky);margin-right:0.5rem;"></i>
+        <strong>Value Chain:</strong> DCAMD generates technical assets → DRICE commercialises and scales → Schools drive academic depth and disciplinary rigour.
+      </div>
+    </div>
+
+    <!-- S15: INDUSTRY PROBLEM BANK -->
+    <div class="slide">
+      <span class="slide-tag sky"><i class="fas fa-industry"></i> Industry Linkage</span>
+      <h2 class="slide-title">Industry Problem Bank & Commercial Pathways</h2>
+      <div class="big-statement">
+        <p>Industry partners (starting with <strong>Qhala</strong>) submit real challenges into the Problem Bank → DRICE distributes to relevant clusters → DCAMD provides technical solutions → outputs become <strong>commercialisable assets.</strong></p>
+      </div>
+      <div class="g2" style="margin-top:1rem;">
+        <div class="card orange-left">
+          <h3><i class="fas fa-tasks" style="color:var(--orange);"></i> Problem Bank Flow</h3>
+          <ul>
+            <li>Industry challenge submitted via DRICE portal</li>
+            <li>Matched to relevant research cluster</li>
+            <li>DCAMD scopes technical approach</li>
+            <li>Solution prototype developed by cluster</li>
+            <li>Commercialisation pathway assessed</li>
+          </ul>
+        </div>
+        <div class="card sky-left">
+          <h3><i class="fas fa-target" style="color:var(--sky);"></i> Target by Dec 2026</h3>
+          <ul>
+            <li>Logged industry problems from 5+ partners</li>
+            <li>3+ solved prototypes delivered</li>
+            <li>1+ licensing concept in negotiation</li>
+            <li>KIPI patent filings for joint DRICE-DCAMD innovations</li>
+            <li>Revenue sharing model established</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- S16: Q2 STRATEGIC PRIORITIES -->
+    <div class="slide">
+      <span class="slide-tag"><i class="fas fa-calendar-check"></i> Q2 Priorities</span>
+      <h2 class="slide-title">Q2 Strategic Priorities & DCAMD Enablement</h2>
+      <div class="g2-3">
+        <div class="card orange-left">
+          <strong>A. Research Capacity Strengthening</strong>
+          <p>6-week accelerator cohorts, monthly writing sprints, cluster mentorship, policy brief integration.</p>
+          <div class="dcamd-badge"><i class="fas fa-microchip"></i> DCAMD: AI-enabled training & digital tools</div>
+        </div>
+        <div class="card sky-left">
+          <strong>B. Research Cluster Activation</strong>
+          <p>Formalise thematic clusters, set collaborative agendas, issue internal grants, run regular engagements.</p>
+          <div class="dcamd-badge"><i class="fas fa-microchip"></i> DCAMD: AI-supported methodologies & collaboration tools</div>
+        </div>
+        <div class="card orange-left">
+          <strong>C. Innovation Pipeline Development</strong>
+          <p>Identify emerging innovations, validation support, link to innovation systems, internal review panels.</p>
+          <div class="dcamd-badge"><i class="fas fa-microchip"></i> DCAMD: Technical innovation support & prototype mentoring</div>
+        </div>
+        <div class="card sky-left">
+          <strong>D. Commercialisation Strengthening</strong>
+          <p>Innovation disclosure, partnership engagement, IP pathways, track and report commercial outputs.</p>
+          <div class="dcamd-badge"><i class="fas fa-microchip"></i> DCAMD: Technical validation & applied AI product readiness</div>
+        </div>
+        <div class="card orange-left">
+          <strong>E. Entrepreneurship Linkages</strong>
+          <p>Incubation pathways, entrepreneurial mentoring, enterprise development opportunities for PG students.</p>
+          <div class="dcamd-badge"><i class="fas fa-microchip"></i> DCAMD: Enterprise-focused AI solutions & readiness mentoring</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- S17: METRICS & KPIs -->
+    <div class="slide">
+      <span class="slide-tag sky"><i class="fas fa-chart-bar"></i> Accountability</span>
+      <h2 class="slide-title">Measuring What Matters: New KPIs</h2>
+      <div class="stop-go">
+        <div class="stop-card stop">
+          <div class="label"><i class="fas fa-ban"></i> We Stop Reporting</div>
+          <ul>
+            <li>Workshops held per semester</li>
+            <li>Participation counts and attendance</li>
+            <li>Events organised by DRICE</li>
+            <li>Satisfaction survey scores</li>
+          </ul>
+        </div>
+        <div class="stop-card go">
+          <div class="label"><i class="fas fa-chart-line"></i> We Report Impact</div>
+          <ul>
+            <li>Grant proposals submitted per quarter</li>
+            <li>Manuscripts produced and accepted</li>
+            <li>Grants won and funds mobilised (KES)</li>
+            <li>Industry MOUs signed and spin-offs launched</li>
+          </ul>
+        </div>
+      </div>
+      <div class="metric-row" style="margin-top:1rem;">
+        <div class="metric-box"><div class="num">📄</div><div class="lbl">Proposals/Quarter</div></div>
+        <div class="metric-box"><div class="num">📚</div><div class="lbl">Manuscripts Produced</div></div>
+        <div class="metric-box"><div class="num">💰</div><div class="lbl">Non-Tuition Revenue</div></div>
+        <div class="metric-box"><div class="num">🤝</div><div class="lbl">Industry MOUs</div></div>
+        <div class="metric-box"><div class="num">⚡</div><div class="lbl">IP Filings</div></div>
+      </div>
+    </div>
+
+    <!-- S18: IMPACT DASHBOARD -->
+    <div class="slide">
+      <span class="slide-tag"><i class="fas fa-tachometer-alt"></i> Dashboard</span>
+      <h2 class="slide-title">DRICE Impact Dashboard (Public, Quarterly)</h2>
+      <p>A live, publicly accessible dashboard tracks all institutional research and innovation outputs in real time.</p>
+      <div class="g2" style="margin-top:1rem;">
+        <div class="card orange-top">
+          <div class="card-icon"><i class="fas fa-scroll" style="color:var(--orange);"></i></div>
+          <strong>Research Output</strong>
+          <p>Papers published, grant proposals submitted, funds mobilised YTD — tracked by cluster and school.</p>
+        </div>
+        <div class="card sky-top">
+          <div class="card-icon"><i class="fas fa-lightbulb" style="color:var(--sky);"></i></div>
+          <strong>Innovation</strong>
+          <p>Prototypes validated, IP disclosures filed, KIPI applications submitted, technology readiness level per innovation.</p>
+        </div>
+        <div class="card orange-top">
+          <div class="card-icon"><i class="fas fa-users" style="color:var(--orange);"></i></div>
+          <strong>Postgraduate Activity</strong>
+          <p>PG students active in clusters, co-authorships produced, DRICE Fellows designated, theses converted to manuscripts.</p>
+        </div>
+        <div class="card sky-top">
+          <div class="card-icon"><i class="fas fa-coins" style="color:var(--sky);"></i></div>
+          <strong>Revenue & Partnerships</strong>
+          <p>Consultancy revenue, licensing income, industry MOUs signed, NGO and government collaborations active.</p>
+        </div>
+      </div>
+      <div class="quote-block" style="margin-top:0.8rem;">
+        <i class="fas fa-trophy" style="color:var(--orange);margin-right:0.5rem;"></i>
+        <strong>DRICE Annual Research Awards:</strong> Best Output of the Year · Most Promising Innovation · PG Researcher of the Year · Cluster of the Year
+      </div>
+    </div>
+
+    <!-- S19: ADDITIONAL STRATEGIC LEVERS -->
+    <div class="slide">
+      <span class="slide-tag sky"><i class="fas fa-sliders-h"></i> Additional Levers</span>
+      <h2 class="slide-title">Additional Strategic Levers We Will Activate</h2>
+      <div class="g2-3">
+        <div class="card orange-left">
+          <div class="card-icon"><i class="fas fa-satellite-dish" style="color:var(--orange);"></i></div>
+          <strong>Research Satellite Network</strong>
+          <p>One DRICE Ambassador per school — monthly research conversations, cluster alignment, bottom-up intelligence gathering.</p>
+        </div>
+        <div class="card sky-left">
+          <div class="card-icon"><i class="fas fa-hourglass-half" style="color:var(--sky);"></i></div>
+          <strong>"Research in 90 Days" Challenge</strong>
+          <p>Faculty competition: deliver a proposal, manuscript, or validated concept within one semester. Prize recognition + funding.</p>
+        </div>
+        <div class="card orange-left">
+          <div class="card-icon"><i class="fas fa-database" style="color:var(--orange);"></i></div>
+          <strong>Daystar Open Dataset Initiative</strong>
+          <p>Publish curated African-context datasets with DOIs — generating citations, collaboration requests, and international visibility.</p>
+        </div>
+        <div class="card sky-left">
+          <div class="card-icon"><i class="fas fa-mug-hot" style="color:var(--sky);"></i></div>
+          <strong>Industry Breakfast Series</strong>
+          <p>Quarterly closed-door event: one research cluster + one industry problem. High-value dialogue, not a public conference.</p>
+        </div>
+        <div class="card orange-left">
+          <div class="card-icon"><i class="fas fa-church" style="color:var(--orange);"></i></div>
+          <strong>Faith & Innovation Lecture Series</strong>
+          <p>Annual high-profile public lecture positioning Daystar as the definitive East African voice on Faith + Technology.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- S20: 6-MONTH TIMELINE -->
+    <div class="slide">
+      <span class="slide-tag"><i class="fas fa-calendar-alt"></i> Execution Timeline</span>
+      <h2 class="slide-title">6-Month Execution Timeline (2026)</h2>
+      <div class="timeline-row">
+        <div class="tl-box">
+          <div class="month">Month 1</div>
+          <p>✅ Identity Statement finalised<br>✅ School profiling begins<br>✅ Qhala MOU signed<br>✅ DRICE Desk activated</p>
+        </div>
+        <div class="tl-box">
+          <div class="month">Month 2</div>
+          <p>📌 School profiles completed<br>🔬 Clusters launched<br>⚡ Upgrade to 6-week accelerator<br>📋 Problem Bank open</p>
+        </div>
+        <div class="tl-box">
+          <div class="month">Month 3</div>
+          <p>📢 Innovation Showcase<br>📚 PG Research Forums begin<br>📄 Commercial Desk live<br>💡 First IP disclosure</p>
+        </div>
+        <div class="tl-box">
+          <div class="month">Month 4–5</div>
+          <p>📊 Opportunity Map published<br>✍️ Write-to-Submit Sprint<br>📈 Impact Dashboard live<br>🤝 2 MOUs signed</p>
+        </div>
+        <div class="tl-box">
+          <div class="month">Month 6</div>
+          <p>🏭 Industry Roundtable<br>📑 Impact Report to VC<br>🤝 3+ MOUs completed<br>🏆 DRICE Awards launched</p>
+        </div>
+      </div>
+      <div class="quote-block sky" style="margin-top:0.5rem;">
+        Every milestone produces an output — not a plan, not a meeting, but a deliverable that advances the pipeline.
+      </div>
+    </div>
+
+    <!-- S21: 12-MONTH PHASED ROLLOUT -->
+    <div class="slide">
+      <span class="slide-tag sky"><i class="fas fa-road"></i> Phased Rollout</span>
+      <h2 class="slide-title">12-Month Phased Strategic Rollout</h2>
+      <div class="g2-3">
+        <div class="card orange-top">
+          <span class="slide-tag" style="font-size:0.65rem;margin-bottom:0.4rem;">Phase 1 · Now–Jun 2026</span>
+          <strong>Ecosystem Mapping & Intelligence</strong>
+          <p>School visits, research profiles, opportunity map, Qhala MOU. Foundation of strategic intelligence.</p>
+        </div>
+        <div class="card sky-top">
+          <span class="slide-tag sky" style="font-size:0.65rem;margin-bottom:0.4rem;">Phase 2 · Jun–Aug 2026</span>
+          <strong>Cluster Formation</strong>
+          <p>Cluster leads named, PG fellows designated, cluster agendas set, first internal grants issued.</p>
+        </div>
+        <div class="card orange-top">
+          <span class="slide-tag" style="font-size:0.65rem;margin-bottom:0.4rem;">Phase 3 · Aug–Dec 2026</span>
+          <strong>Research Acceleration</strong>
+          <p>Grant submissions, manuscript production, policy briefs published, Innovation Showcase held.</p>
+        </div>
+        <div class="card sky-top">
+          <span class="slide-tag sky" style="font-size:0.65rem;margin-bottom:0.4rem;">Phase 4 · Jan–Jun 2027</span>
+          <strong>Innovation Translation</strong>
+          <p>IP filings at KIPI, Industry Roundtable, 5+ MOUs signed, prototype commercialisation pathways.</p>
+        </div>
+        <div class="card orange-top">
+          <span class="slide-tag" style="font-size:0.65rem;margin-bottom:0.4rem;">Phase 5 · Mid 2027+</span>
+          <strong>Commercialisation & Enterprise</strong>
+          <p>Spin-offs launched, licensing revenue flowing, regional conference hosted, non-tuition income stream established.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- S22: DCAMD STRATEGIC CONTRIBUTION SUMMARY -->
+    <div class="slide">
+      <span class="slide-tag sky"><i class="fas fa-microchip"></i> DCAMD Deep Dive</span>
+      <h2 class="slide-title">DCAMD: Full Strategic Contribution Map</h2>
+      <p>DCAMD's role maps directly onto all five Q2 strategic priorities, providing the technical capability layer.</p>
+      <div class="g2" style="margin-top:0.8rem;">
+        <div>
+          <ul>
+            <li><strong>Research Capacity:</strong> AI-enabled training, digital tools, AI-assisted methodology development</li>
+            <li><strong>Cluster Activation:</strong> AI-supported methods, innovation mentoring, digital collaboration platforms</li>
+            <li><strong>Innovation Pipeline:</strong> Technical support, prototype pathway mentoring, AI-based solutions</li>
+            <li><strong>Commercialisation:</strong> Technical validation, industry-facing pathways, applied AI product readiness</li>
+            <li><strong>Entrepreneurship:</strong> Innovation acceleration, enterprise-focused AI solutions, startup mentoring</li>
+          </ul>
+        </div>
+        <div class="big-statement" style="margin:0;">
+          <p style="font-size:1rem;margin-bottom:0.7rem;"><strong>Without DCAMD, the pipeline loses its technical engine.</strong></p>
+          <p>Every DRICE output becomes technologically robust, industry-ready, and commercially viable <strong>because DCAMD is embedded at every stage.</strong></p>
+        </div>
+      </div>
+      <div class="quote-block" style="margin-top:0.8rem;">
+        <strong>Result:</strong> The University produces research that funders trust, industry wants to license, and governments can implement.
+      </div>
+    </div>
+
+    <!-- S23: INTEGRATED ECOSYSTEM DIAGRAM -->
+    <div class="slide">
+      <span class="slide-tag"><i class="fas fa-network-wired"></i> System View</span>
+      <h2 class="slide-title">The Integrated Research-to-Enterprise Ecosystem</h2>
+      <div style="background:linear-gradient(135deg,var(--sky-pale),var(--orange-pale));border-radius:1.4rem;padding:1.5rem;text-align:center;margin-bottom:1rem;border:1.5px solid var(--sky-mid);">
+        <div style="font-family:'Syne',sans-serif;font-size:1.2rem;font-weight:800;color:var(--sky-deep);">
+          Research Capacity → AI-Enabled Innovation → Commercialisation → Enterprise Growth
+        </div>
+      </div>
+      <div class="g2">
+        <div>
+          <div class="card sky-left" style="margin-bottom:0.8rem;">
+            <strong><i class="fas fa-university" style="color:var(--sky);margin-right:0.4rem;"></i>DRICE anchors the institutional agenda</strong>
+            <p>Research, innovation, commercialisation, and entrepreneurship — the ecosystem architecture and policy backbone.</p>
+          </div>
+          <div class="card orange-left">
+            <strong><i class="fas fa-microchip" style="color:var(--orange);margin-right:0.4rem;"></i>DCAMD powers the technical engine</strong>
+            <p>AI models, digital tools, data infrastructure, and specialised technical capacity that makes outputs industrially viable.</p>
+          </div>
+        </div>
+        <div class="big-statement" style="margin:0;">
+          <p style="font-size:0.95rem;margin-bottom:0.6rem;"><strong>Strategic Outcome:</strong></p>
+          <p>The University moves beyond isolated activities toward a coordinated ecosystem where research, innovation, and enterprise development are <strong>mutually reinforcing and self-sustaining</strong>.</p>
+          <p style="margin-top:0.6rem;">DRICE provides institutional infrastructure. DCAMD provides specialised technical capability. Together, they create the bridge between research capacity and enterprise outcomes.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- S24: RISKS & MITIGATION -->
+    <div class="slide">
+      <span class="slide-tag sky"><i class="fas fa-shield-alt"></i> Risk Management</span>
+      <h2 class="slide-title">Risks, Mitigations & Critical Success Factors</h2>
+      <div class="g2">
+        <div>
+          <h3><i class="fas fa-exclamation-triangle" style="color:var(--orange);"></i> Key Risks</h3>
+          <div class="card orange-left" style="margin-bottom:0.7rem;">
+            <strong>Faculty Engagement</strong>
+            <p>Risk: Low uptake of accelerators and clusters. Mitigation: Embedded DRICE Ambassadors per school, grant incentives, recognition awards.</p>
+          </div>
+          <div class="card orange-left">
+            <strong>Pipeline Stalling</strong>
+            <p>Risk: Outputs don't reach commercialisation. Mitigation: Monthly accountability forums, dashboard tracking, staged milestones with real consequences.</p>
+          </div>
+        </div>
+        <div>
+          <h3><i class="fas fa-check-double" style="color:var(--sky);"></i> Critical Success Factors</h3>
+          <div class="card sky-left" style="margin-bottom:0.7rem;">
+            <strong>VC and Senior Leadership Buy-in</strong>
+            <p>The enterprise model requires institutional commitment, not just DRICE enthusiasm. Regular VC reporting keeps it visible.</p>
+          </div>
+          <div class="card sky-left">
+            <strong>DRICE–DCAMD Integration</strong>
+            <p>The pipeline only works if DRICE and DCAMD operate as one coordinated system — shared meetings, shared dashboards, shared KPIs.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- S25: QUICK WINS LIST -->
+    <div class="slide">
+      <span class="slide-tag"><i class="fas fa-star"></i> Quick Wins</span>
+      <h2 class="slide-title">Quick Wins: What We Do in the First 30 Days</h2>
+      <div class="g2">
+        <div>
+          <h3><i class="fas fa-bolt" style="color:var(--orange);"></i> DRICE Immediate Actions</h3>
+          <ul>
+            <li>Publish Research Identity Statement to all staff</li>
+            <li>Launch school visit schedule (Ecosystem Mapping)</li>
+            <li>Activate Innovation Disclosure Form (one-page)</li>
+            <li>Schedule first 6-week accelerator cohort</li>
+            <li>Qhala MOU signing ceremony</li>
+            <li>Announce DRICE PG Fellow nominations open</li>
+          </ul>
+        </div>
+        <div>
+          <h3><i class="fas fa-bolt" style="color:var(--sky);"></i> DCAMD Immediate Actions</h3>
+          <ul>
+            <li>Map all current AI and digital projects to pipeline stages</li>
+            <li>Identify 3 faculty for first DCAMD-DRICE co-delivered accelerator</li>
+            <li>Launch "AI for Research" introductory module for PGs</li>
+            <li>Open Problem Bank intake with Qhala technical leads</li>
+            <li>Assign DCAMD technical liaison to each cluster</li>
+            <li>Schedule first Industry Breakfast Series date</li>
+          </ul>
+        </div>
+      </div>
+      <div class="quote-block sky" style="margin-top:0.8rem;">
+        "Speed of execution signals seriousness of intent. Every action in Month 1 sets the institutional culture for the next 3 years."
+      </div>
+    </div>
+
+    <!-- S26: CLOSING COMMITMENT -->
+    <div class="slide hero-bg">
+      <span class="slide-tag" style="background:rgba(244,123,32,0.2);border-color:rgba(244,123,32,0.4);color:#FFA64D;">
+        <i class="fas fa-flag"></i> Our Commitment
+      </span>
+      <h2 class="slide-title" style="color:#fff;">Daystar University: An Institution on the Move</h2>
+      <div style="font-size:1.15rem;font-weight:600;color:rgba(255,255,255,0.9);line-height:1.7;margin:1rem 0;">
+        "DRICE is building the research-to-impact pipeline that moves Daystar University toward the enterprise model — anchored in faith, centred in Africa, measured by transformation."
+      </div>
+      <div class="quote-block" style="background:rgba(244,123,32,0.15);border-left-color:var(--orange-light);">
+        <span style="color:rgba(255,255,255,0.9);">
+          We will <strong style="color:var(--orange-light);">report impact</strong>, not activities. We will <strong style="color:var(--orange-light);">produce revenue</strong>, not just events. We will <strong style="color:var(--orange-light);">commercialise</strong>, not just publish. <strong style="color:#fff;">DCAMD is central</strong> — it provides the technical training, AI models, and data backbone that make innovation and research acceleration possible at scale.
+        </span>
+      </div>
+      <hr class="divider">
+      <div style="display:flex;gap:1rem;flex-wrap:wrap;margin-top:0.5rem;">
+        <div class="pillar-box" style="background:rgba(255,255,255,0.1);border-color:rgba(255,255,255,0.2);color:#fff;min-width:140px;">
+          <i class="fas fa-flask" style="color:var(--orange-light);"></i>Research Excellence
+        </div>
+        <div class="pillar-box" style="background:rgba(244,123,32,0.15);border-color:rgba(244,123,32,0.3);color:#FFA64D;min-width:140px;">
+          <i class="fas fa-lightbulb" style="color:var(--orange-light);"></i>AI-Powered Innovation
+        </div>
+        <div class="pillar-box" style="background:rgba(255,255,255,0.1);border-color:rgba(255,255,255,0.2);color:#fff;min-width:140px;">
+          <i class="fas fa-coins" style="color:var(--sky-mid);"></i>Commercial Revenue
+        </div>
+        <div class="pillar-box" style="background:rgba(26,155,215,0.15);border-color:rgba(26,155,215,0.3);color:var(--sky-mid);min-width:140px;">
+          <i class="fas fa-globe-africa" style="color:var(--sky-mid);"></i>African Enterprise
+        </div>
+      </div>
+      <p class="scripture" style="background:rgba(255,255,255,0.1);color:rgba(255,255,255,0.8);margin-top:1rem;">
+        <i class="fas fa-book-open"></i> "See, I am doing a new thing… do you not perceive it?" — Isaiah 43:19
+      </p>
+      <p style="color:rgba(255,255,255,0.45);font-size:0.78rem;margin-top:1rem;text-align:right;">April 2026 · Daystar University · DRICE + DCAMD</p>
+    </div>
+
+  </div><!-- /slides-shell -->
+
+  <!-- NAVIGATION -->
+  <div class="nav-wrapper">
+    <button class="nav-btn" id="prevBtn"><i class="fas fa-chevron-left"></i> Previous</button>
+    <div class="slide-counter" id="slideCounter">Slide 1 / 26</div>
+    <button class="nav-btn" id="nextBtn">Next <i class="fas fa-chevron-right"></i></button>
+  </div>
+
+  <div class="dots" id="dotsContainer"></div>
+
+  <footer>Daystar University · DRICE + DCAMD · Integrated Research-to-Enterprise Ecosystem Roadmap · April 2026</footer>
+</div>
+
+<script>
+const slides = document.querySelectorAll('.slide');
+const total = slides.length;
+let cur = 0;
+
+const counter = document.getElementById('slideCounter');
+const dotsEl  = document.getElementById('dotsContainer');
+const fill    = document.getElementById('progressFill');
+const prevBtn = document.getElementById('prevBtn');
+const nextBtn = document.getElementById('nextBtn');
+
+function go(n) {
+  slides[cur].classList.remove('active');
+  cur = Math.max(0, Math.min(n, total-1));
+  slides[cur].classList.add('active');
+  counter.textContent = `Slide ${cur+1} / ${total}`;
+  fill.style.width = `${((cur+1)/total)*100}%`;
+  prevBtn.disabled = cur === 0;
+  nextBtn.disabled = cur === total-1;
+  buildDots();
+  window.scrollTo({top:0, behavior:'smooth'});
+}
+
+function buildDots() {
+  dotsEl.innerHTML = '';
+  slides.forEach((_, i) => {
+    const d = document.createElement('div');
+    d.className = 'dot' + (i === cur ? ' active' : '');
+    d.addEventListener('click', () => go(i));
+    dotsEl.appendChild(d);
+  });
+}
+
+prevBtn.addEventListener('click', () => go(cur-1));
+nextBtn.addEventListener('click', () => go(cur+1));
+
+document.addEventListener('keydown', e => {
+  if (e.key === 'ArrowRight') go(cur+1);
+  if (e.key === 'ArrowLeft')  go(cur-1);
+});
+
+// Touch swipe
+let touchX = null;
+document.querySelector('.slides-shell').addEventListener('touchstart', e => { touchX = e.touches[0].clientX; });
+document.querySelector('.slides-shell').addEventListener('touchend',   e => {
+  if (touchX === null) return;
+  const dx = e.changedTouches[0].clientX - touchX;
+  if (Math.abs(dx) > 50) go(dx < 0 ? cur+1 : cur-1);
+  touchX = null;
+});
+
+go(0);
+</script>
+</body>
+</html>
